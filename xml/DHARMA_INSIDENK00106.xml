@@ -69,8 +69,8 @@
 <bibl><ptr target="bib:Casparis1956_01"/><citedRange unit="page">1-2</citedRange></bibl>
 		</listBibl>
            <listBibl type="secondary">
-		<bibl><ptr target="bib:Schnitger1935_01"/>2-3</bibl>
-		<bibl><ptr target="bib:OV1931-1935"/><citedRange>15</citedRange></bibl>
+		<bibl><ptr target="bib:Schnitger1935_01"/><citedRange unit="page">2-3</citedRange></bibl>
+		<bibl><ptr target="bib:OV1931-1935"/><citedRange unit="page">15</citedRange></bibl>
 		<bibl><ptr target="bib:Krom1938_01"/><citedRange unit="page">8-11</citedRange></bibl>
 		<bibl><ptr target="bib:Soeroso1996_01"/><citedRange unit="page">8-11</citedRange></bibl>
 		<bibl><ptr target="bib:BambangBudiUtomo2007_01"/><citedRange unit="page">15</citedRange><citedRange unit="item">SBS no. 10</citedRange></bibl>
