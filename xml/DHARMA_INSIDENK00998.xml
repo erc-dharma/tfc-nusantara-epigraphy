@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Charter of Gilikan, ca. 925 CE</title>
+        <title>N. 998. Charter of Gilikan, ca. 925 CE</title>
         <respStmt>
           <resp key="creator">author of digital edition</resp>
           <persName ref="part:argr">
@@ -15,7 +15,7 @@
       <publicationStmt>
         <authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
         <pubPlace>Paris, Jakarta</pubPlace>
-      	<idno type="filename">DHARMA_INSIDENKGilikan<!--DHARMA_INS12Gilikan-->.xml</idno>
+      	<idno type="filename">DHARMA_INSIDENK00998.xml</idno>
         <availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
         <date from="2019" to="2026">2019-2026</date>
       </publicationStmt>
@@ -40,6 +40,7 @@
          <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
       </encodingDesc>
     <revisionDesc>
+    	<change who="part:argr" when="2026-11-09" status="draft">Assigned number N. 998</change>
     	<change who="part:argr" when="2026-04-26" status="draft">Manual modifications of encoding</change>
     	<change who="part:mime" when="2023-07-19" status="draft">automatic conversion from googledoc</change>
     </revisionDesc>
@@ -155,7 +156,7 @@ Problem of ndaḥ, Andaḥ, Indaḥ.
 -->
 </div>
       <div type="bibliography">
-        <p>Plate 2 first deciphered by Holle (<bibl rend="omitname"><ptr target="bib:Holle1880_02"/></bibl>); both plates deciphered by Brandes (<bibl rend="omitname"><ptr target="bib:Brandes1913_01"/></bibl>); the latter edition reproduced by Sarkar (<bibl rend="omitname"><ptr target="bib:Sarkar1971-1972_01"/></bibl>). The text of plate 1 is re-edited here from photos; since no photos of plate 2 are available, the text furnished here is based on a comparison of Holle's and Brandes' readings; on several minor points I have had to guess the real spelling of the text on the plate. The text is translated here for the first time.</p>
+        <p>Plate 2 first deciphered by Holle (<bibl rend="omitname"><ptr target="bib:Holle1880_02"/></bibl>); both plates deciphered by Brandes (<bibl rend="omitname"><ptr target="bib:Brandes1913_01"/></bibl>); the latter edition reproduced by Sarkar (<bibl rend="omitname"><ptr target="bib:Sarkar1971-1972_01"/></bibl>). The text of plate 1 is re-edited here from photos; since no photos of plate 2 are available, the text furnished here is based on a comparison of Holle's and Brandes' readings; on several minor points I have had to guess the real spelling of the text on the plate. <!--The text is translated here for the first time.--></p>
         <listBibl type="primary">
           <bibl n="H"><ptr target="bib:Holle1880_02"/><citedRange unit="page">2-3</citedRange></bibl>
 	   <bibl n="B"><ptr target="bib:Brandes1913_01"/><citedRange unit="item">CII-CIII</citedRange><citedRange unit="page">231-234</citedRange></bibl>
