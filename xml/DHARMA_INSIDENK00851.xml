@@ -27,7 +27,7 @@
               <publicationStmt>
                  <authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
                  <pubPlace>Paris</pubPlace>
-                 <idno type="filename">DHARMA_INSIDENKBalekambang.xml</idno>
+                 <idno type="filename">DHARMA_INSIDENK00851.xml</idno>
                  <availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
                 <date from="2019" to="2026">2019-2026</date>
             </publicationStmt>
@@ -56,6 +56,7 @@
          <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
       </encodingDesc>
         <revisionDesc>
+        	<change who="part:argr" when="2026-11-27" status="draft">adjusted file name</change>
             <change who="part:argr" when="2024-08-13" status="draft">encoded the inscription</change>
         </revisionDesc>
     </teiHeader>
