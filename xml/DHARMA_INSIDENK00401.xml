@@ -8,26 +8,19 @@
    <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>Palepangan charter (828 Śaka)</title>
+            <title>N. 401. Palepangan Charter (828 Śaka)</title>
             <respStmt>
-               <resp key="contributor">EpiDoc encoding</resp>
+               <resp key="contributor">author of digital edition</resp>
                <persName ref="part:argr">
                   <forename>Arlo</forename>
                   <surname>Griffiths</surname>
                </persName>
             </respStmt>
-            <respStmt>
-               <resp key="creator">intellectual authorship of edition</resp>
-               <persName ref="part:argr">
-                  <forename>Arlo</forename>
-                  <surname>Griffiths</surname>
-               </persName>
-            </respStmt> 
          <funder>European Research Council (ERC), grant agreement no 809994</funder></titleStmt>
          <publicationStmt>
             <authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
             <pubPlace>Lyon</pubPlace>
-            <idno type="filename">DHARMA_INSIDENKPalepangan.xml</idno>
+            <idno type="filename">DHARMA_INSIDENK00401.xml</idno>
             <availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
             <date from="2019" to="2026">2019-2026</date>
          </publicationStmt>
@@ -53,6 +46,7 @@
          <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
       </encodingDesc>
       <revisionDesc>
+         <change who="part:argr" when="2026-12-01" status="draft">changed filename</change>
          <change who="part:wjsa" when="2025-03-24" status="draft">Added new reading for toponym Syukan</change>
          <change who="part:wjsa" when="2024-05-01" status="draft">Fixed an error in the de Casparis blockquote</change>
          <change who="part:argr" when="2021-02-04" status="draft">further revisions to various parts of the file</change>
@@ -147,7 +141,7 @@
 <app loc="1v13">
 <lem source="bib:Damais1970_01">syukan·</lem>
 <rdg source="bib:Boechari1985-1986_01 bib:Bosch1917_02">syutan·</rdg>
-<note>The reading <foreign>syukan·</foreign> offered by Damais (<bibl rend="omitname"><ptr target="Damais1970_01"/><citedRange unit="page">517</citedRange></bibl>) seems clear, as the shape of the <foreign>akṣara</foreign> differs notably from that of <foreign>ta</foreign> found elsewhere on the plate. The toponym Syukan is well-known from boundary stone inscriptions of the Lokapāla period, likewise associated with the <foreign>vatək</foreign> Tiru Raṇu (<bibl><ptr target="bib:TitiSurtiNastiti2018_01"/><citedRange>204-206</citedRange></bibl>).</note>
+<note>The reading <foreign>syukan·</foreign> offered by Damais (<bibl rend="omitname"><ptr target="bib:Damais1970_01"/><citedRange unit="page">517</citedRange></bibl>) seems clear, as the shape of the <foreign>akṣara</foreign> differs notably from that of <foreign>ta</foreign> found elsewhere on the plate. The toponym Syukan is well-known from boundary stone inscriptions of the Lokapāla period, likewise associated with the <foreign>vatək</foreign> Tiru Raṇu (<bibl><ptr target="bib:TitiSurtiNastiti2018_01"/><citedRange>204-206</citedRange></bibl>).</note>
 </app>
 <app loc="1v14">
 <lem source="bib:Bosch1917_02">lampahan·</lem>
