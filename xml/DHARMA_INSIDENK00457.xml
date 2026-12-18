@@ -8,16 +8,9 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>Laguna Copper plate (820 Śaka)</title>
+                <title>N. 457. Laguna Copper plate (820 Śaka)</title>
             	<respStmt>
-            		<resp key="contributor">EpiDoc Encoding</resp>
-            		<persName ref="part:argr">
-            			<forename>Arlo</forename>
-            			<surname>Griffiths</surname>
-            		</persName>
-            	</respStmt>
-            	<respStmt>
-            		<resp key="creator">intellectual authorship of edition</resp>
+            		<resp key="creator">author of digital edition</resp>
             		<persName ref="part:argr">
             			<forename>Arlo</forename>
             			<surname>Griffiths</surname>
@@ -27,7 +20,7 @@
         	<publicationStmt>
         		<authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
         		<pubPlace>Jakarta</pubPlace>
-        		<idno type="filename">DHARMA_INSIDENKLaguna.xml</idno>
+        		<idno type="filename">DHARMA_INSIDENK00457.xml</idno>
         		<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
                 <date from="2019" to="2026">2019-2026</date>
             </publicationStmt>
@@ -56,12 +49,13 @@
          <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
       </encodingDesc>
         <revisionDesc>
+            <change who="part:argr" when="2026-12-18" status="draft">revised file name and header</change>
             <change who="part:argr" when="2023-03-21" status="draft">initial encoding of the inscription</change>
         </revisionDesc>
     </teiHeader>
     <text xml:space="preserve">
       <body>
-         <div type="edition" xml:lang="omy-Latn">
+         <div type="edition" xml:lang="omy-Latn" rendition="class:38769 maturity:83213">
 <p><lb n="1"/>svasti śaka-varṣātīta <num value="822">822</num> vaisākha-māsa diṁ jyotiṣa, caturthi kr̥ṣṇa-pakṣa so<lb n="2" break="no"/>ma-vāra</p> 
 
 <p>sāna tatkāla dayaṁ Aṅkatan· lavan· dṅan·ña sānak· barṅāran· si bukaḥ <lb n="3"/>Anak·da daṁ hvan namvran· dibari varadāna viśuddhapā<add place="below">tra</add> Uliḥ saṁ pamgat· senāpati di tuṇḍu<lb n="4" break="no"/>n· barjā<supplied reason="omitted">di</supplied> daṁ hvan nāyaka tuhān· pailaḥ jayadeva, di krama daṁ hvan namvran· dṅan· daṁ kāya<lb n="5"/>stha śuddhānu diparlappas· hutaṁda valānda <abbr>kā</abbr> <num value="1">1</num> <abbr>su</abbr> <num value="8">8</num> di hadapan· daṁ hvan nāyaka tuhān· pu<lb n="6" break="no"/>liran· kasumuran·, daṁ hvan nāyaka tuhān· pailaḥ barjādi gaṇaśakti, daṁ hvan nāyaka tu<lb n="7" break="no"/>hān· binvāṅan· barjādi biśruta<supplied reason="subaudible">,</supplied> tathāpi sādānda sānak· kaparāvis· Uliḥ saṁ pamgat· de<lb n="8" break="no"/>vata varjādi saṁ pamgat· mḍaṁ dari bhaktinda diparhulun· saṁ pamgat·, ya makāña sādāña Anak· <lb n="9"/>cucu daṁ hvan namvran· śuddha ya kaparāvis· di hutaṁda daṁ hvan namvran· di saṁ pamgat· devata,</p>
@@ -77,24 +71,32 @@
                </listApp>
          </div>
          <div type="translation" source="bib:Clave+Griffiths2022_01">
-<p>Hail! Elapsed Śaka year 822, month of Vaisākha according to the astral sciences (jyotiṣa), fourth (tithi) of the waning fortnight, a Monday: that was the time when a female servant (dayaṅ) who had been taken over (aṅkatan) [in debt-bondage] together with her siblings (lavan dṅan-ña sa-anak), called si Bukah, child of daṅ hvan Namwran,  was awarded a debt clearance document (viśuddhapātra). [It was awarded] by the officiant (saṅ pamgat), army commander (senāpati) at Tundun, with the title daṅ hvan nāyaka tuhān  of Pailah Jayadeva.  Regarding the specifics (di krama) of daṅ hvan Namwran, with the scribe (kāyastha), being cleared (śuddha): what (anu) was resolved (diparlappas) was his military debt  (amounting to) 1 kāṭi and 8 suvarṇa [that had been contracted] in front of (the following witnesses): 
-daṅ hvan nāyaka tuhān of Puliran Kasumuran, 
-daṅ hvan nāyaka tuhān of Pailah, with the title Ganasakti,
-daṅ hvan nāyaka tuhān of Binwangan, with the title Bisruta.
-But by the deity officiant (pamgat) with the title officiant of Mdang,  all (sa-ada-nda) her (i.e., Bukah’s) siblings together (kaparāvis), because of (dari) their loyalty (bhakti-nda) [when they were] owned as slaves (diparhulun) by the officiant, that was the reason why (ya makāña) all children [and] grand-children of daṅ hvan Namwran were cleared together of (di) the debt of daṅ hvan Namwran to (di) the deity officiant.
-If there be (syāt) anyone who will doubt this, subsequently, in the days ahead; if there be people who will say “the debt of daṅ hva[n Namwran] has not yet been resolved” ...
-</p>
+<p n="1-9">Hail! Elapsed Śaka year 822, month of Vaiśākha according to the astral sciences (<foreign>jyotiṣa</foreign>), fourth (<foreign>tithi</foreign>) of the waning fortnight, a Monday: that was the time when a female servant (<foreign>dayaṅ</foreign>) who had been taken over (<foreign>aṅkatan</foreign>) [in debt-bondage] together with her siblings (<foreign>lavan dṅan-ña sa-anak</foreign>), called si Bukah, child of <foreign>daṅ hvan</foreign> Namwran, was awarded a debt clearance document (<foreign>viśuddhapātra</foreign>). [It was awarded] by the official (<foreign>saṅ pamgat</foreign>), army commander (<foreign>senāpati</foreign>) at Tundun, with the title <foreign>daṅ hvan nāyaka tuhān</foreign> of Pailah Jayadeva. Regarding the specifics (<foreign>di krama</foreign>) of <foreign>daṅ hvan</foreign> Namwran, with the scribe (<foreign>kāyastha</foreign>), being cleared (<foreign>śuddha</foreign>): what (<foreign>anu</foreign>) was resolved (<foreign>diparlappas</foreign>) was his debt, a bursary (<foreign>valānda</foreign>) of 1 <foreign>kāṭi</foreign> and 8 <foreign>suvarṇa</foreign><note>In <bibl rend="omitname"><ptr target="bib:Clave+Griffiths2022_01"/></bibl>, this was translated: <q>was his military debt (amounting to) 1 <foreign>kāṭi</foreign> and 8 <foreign>suvarṇa</foreign></q>.</note> [that had been contracted] in front of (the following witnesses): 
+<!-- 
+was his valānda debt of 1 kā ̇ti and 8 suvarṇa OR 
+was his debt, a bursary (<foreign>valānda</foreign>) of 1 kāṭi and 8 suvarṇa
+
+
+ -->
+<list>
+<item><foreign>daṅ hvan nāyaka tuhān</foreign> of Puliran Kasumuran,</item>
+<item><foreign>daṅ hvan nāyaka tuhān</foreign> of Pailah, with the title Ganasakti,</item>
+<item><foreign>daṅ hvan nāyaka tuhān</foreign> of Binwangan, with the title Bisruta.</item>
+</list>
+
+But by the deity official (<foreign>pamgat</foreign>) with the title officiant of Mdang, all (<foreign>sa-ada-nda</foreign>) her (i.e., Bukah’s) siblings together (<foreign>kaparāvis</foreign>), because of (<foreign>dari</foreign>) their loyalty (<foreign>bhakti-nda</foreign>) [when they were] owned as slaves (<foreign>diparhulun</foreign>) by the officiant, that was the reason why (<foreign>ya makāña</foreign>) all children [and] grand-children of <foreign>daṅ hvan</foreign> Namwran were cleared together of (<foreign>di</foreign>) the debt of <foreign>daṅ hvan</foreign> Namwran to (di) the deity officiant.</p>
+<p n="9-10">If there be (<foreign>syāt</foreign>) anyone who will doubt this, subsequently, in the days ahead; if there be people who will say <q>the debt of <foreign>daṅ hva[n</foreign> Namwran] has not yet been resolved</q> ...</p>
          </div>
          <div type="commentary">
             <!--commentary encoded as per section §9.3 -->
          </div>
         <div type="bibliography">
-           <p><!-- formulate epigraphic lemma here, using the items of primary bibliography --></p>
+           <p>For previous scholarship, see the record <ref target="https://idenk.net/INS-EN/00457">IDENK N. 457</ref>. This digital edition after the publication by Clavé &amp; Griffiths (<bibl rend="omitname"><ptr target="bib:Clave+Griffiths2022_01"/></bibl>), with a modification of the interpretation of valānda in line 5 after  .</p>
         	<listBibl type="primary">
 	<bibl n="G"><ptr target="bib:Clave+Griffiths2022_01"/><citedRange unit="page">180</citedRange></bibl>
 	</listBibl>
            <listBibl type="secondary">
-              <bibl/><!-- one <bibl/> per item of secondary bibliography -->
+              <bibl><ptr target="bib:WahyuRizkyAndhifani+al2025_01"/><citedRange unit="page">10-12</citedRange></bibl>
            </listBibl>
         </div>
       </body>
